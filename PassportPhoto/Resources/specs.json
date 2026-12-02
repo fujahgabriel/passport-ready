@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "specs": [
+    {
+      "id": "icao", "countryCode": "", "countryName": "International", "region": "international", "document": "biometric",
+      "widthMM": 35, "heightMM": 45, "headHeightMM": [32, 36],
+      "backgrounds": ["lightGrey", "white"],
+      "notes": ["ICAO 9303 standard used by most passport offices worldwide."]
+    },
+    {
+      "id": "us-passport", "countryCode": "US", "countryName": "United States", "region": "americas", "document": "passport",
+      "widthMM": 51, "heightMM": 51, "headHeightMM": [25, 35], "eyeLineFromBottomMM": [28, 35],
+      "backgrounds": ["white", "offWhite"],
+      "digital": { "width": 1200, "height": 1200, "maxFileKB": 240 },
+      "inchesLabel": "2 × 2 in",
+      "notes": ["Glasses are not allowed.", "Taken within the last 6 months.", "Neutral expression or natural smile, both eyes open."]
+    },
+    {
+      "id": "us-visa", "countryCode": "US", "countryName": "United States", "region": "americas", "document": "visa",
+      "widthMM": 51, "heightMM": 51, "headHeightMM": [25, 35], "eyeLineFromBottomMM": [28, 35],
+      "backgrounds": ["white", "offWhite"],
+      "digital": { "width": 600, "height": 600, "maxFileKB": 240 },
+      "inchesLabel": "2 × 2 in",
+      "notes": ["Digital upload must be 600–1200 px square, under 240 KB.", "Glasses are not allowed."]
+    },
+    {
+      "id": "ca-passport", "countryCode": "CA", "countryName": "Canada", "region": "americas", "document": "passport",
+      "widthMM": 50, "heightMM": 70, "headHeightMM": [31, 36],
+      "backgrounds": ["white", "offWhite"],
+      "notes": ["Photographer's name, address and date must be on the back of one photo."]
+    },
+    {
+      "id": "gb-passport", "countryCode": "GB", "countryName": "United Kingdom", "region": "europe", "document": "passport",
+      "widthMM": 35, "heightMM": 45, "headHeightMM": [29, 34],
+      "backgrounds": ["lightGrey", "offWhite"],
+      "digital": { "width": 700, "height": 900 },
+      "notes": ["Plain cream or light grey background.", "No glasses unless medically necessary."]
+    },
+    {
+      "id": "schengen-visa", "countryCode": "EU", "countryName": "Schengen Area", "region": "europe", "document": "visa",
+      "widthMM": 35, "heightMM": 45, "headHeightMM": [32, 36],
+      "backgrounds": ["lightGrey", "white"],
+      "notes": ["Accepted by all Schengen member consulates."]
+    },
+    {
+      "id": "de-passport", "countryCode": "DE", "countryName": "Germany", "region": "europe", "document": "passport",
+      "widthMM": 35, "heightMM": 45, "headHeightMM": [32, 36],
+      "backgrounds": ["lightGrey", "white"],
+      "notes": ["Biometric photo: neutral expression, mouth closed."]
+    },
+    {
+      "id": "fr-passport", "countryCode": "FR", "countryName": "France", "region": "europe", "document": "passport",
+      "widthMM": 35, "heightMM": 45, "headHeightMM": [32, 36],
+      "backgrounds": ["lightGrey", "lightBlue"],
+      "notes": ["White backgrounds are not accepted."]
+    },
+    {
+      "id": "it-passport", "countryCode": "IT", "countryName": "Italy", "region": "europe", "document": "passport",
+      "widthMM": 35, "heightMM": 45, "headHeightMM": [32, 36],
+      "backgrounds": ["white", "lightGrey"]
+    },
+    {
+      "id": "nl-passport", "countryCode": "NL", "countryName": "Netherlands", "region": "europe", "document": "passport",
+      "widthMM": 35, "heightMM": 45, "headHeightMM": [32, 36],
+      "backgrounds": ["lightGrey", "lightBlue"]
+    },
+    {
+      "id": "ie-passport", "countryCode": "IE", "countryName": "Ireland", "region": "europe", "document": "passport",
+      "widthMM": 35, "heightMM": 45, "headHeightMM": [32, 36],
+      "backgrounds": ["offWhite", "lightGrey"]
+    },
+    {
+      "id": "ng-passport", "countryCode": "NG", "countryName": "Nigeria", "region": "africa", "document": "passport",
+      "widthMM": 35, "heightMM": 45, "headHeightMM": [32, 36],
+      "backgrounds": ["white"],
+      "notes": ["White background, ears visible.", "No glasses or caps."]
+    },
+    {
+      "id": "gh-passport", "countryCode": "GH", "countryName": "Ghana", "region": "africa", "document": "passport",
+      "widthMM": 35, "heightMM": 45, "headHeightMM": [32, 36],
+      "backgrounds": ["white"]
+    },
+    {
+      "id": "za-passport", "countryCode": "ZA", "countryName": "South Africa", "region": "africa", "document": "passport",
+      "widthMM": 35, "heightMM": 45, "headHeightMM": [32, 36],
+      "backgrounds": ["white", "offWhite"]
+    },
+    {
+      "id": "in-passport", "countryCode": "IN", "countryName": "India", "region": "asiaPacific", "document": "passport",
+      "widthMM": 35, "heightMM": 45, "headHeightMM": [32, 36],
+      "backgrounds": ["white"],
+      "notes": ["Face should cover about 80% of the photo."]
+    },
+    {
+      "id": "in-visa", "countryCode": "IN", "countryName": "India", "region": "asiaPacific", "document": "visa",
+      "widthMM": 51, "heightMM": 51, "headHeightMM": [25, 35], "eyeLineFromBottomMM": [28, 35],
+      "backgrounds": ["white"],
+      "digital": { "width": 600, "height": 600, "maxFileKB": 1000 },
+      "inchesLabel": "2 × 2 in",
+      "notes": ["e-Visa upload: square JPEG, 10 KB–1 MB."]
+    },
+    {
+      "id": "cn-visa", "countryCode": "CN", "countryName": "China", "region": "asiaPacific", "document": "visa",
+      "widthMM": 33, "heightMM": 48, "headHeightMM": [28, 33],
+      "backgrounds": ["white"],
+      "digital": { "width": 354, "height": 472, "maxFileKB": 120 },
+      "notes": ["Head width 15–22 mm.", "Ears should be visible."]
+    },
+    {
+      "id": "jp-passport", "countryCode": "JP", "countryName": "Japan", "region": "asiaPacific", "document": "passport",
+      "widthMM": 35, "heightMM": 45, "headHeightMM": [32, 36],
+      "backgrounds": ["white", "lightGrey"]
+    },
+    {
+      "id": "kr-passport", "countryCode": "KR", "countryName": "South Korea", "region": "asiaPacific", "document": "passport",
+      "widthMM": 35, "heightMM": 45, "headHeightMM": [32, 36],
+      "backgrounds": ["white"]
+    },
+    {
+      "id": "sg-passport", "countryCode": "SG", "countryName": "Singapore", "region": "asiaPacific", "document": "passport",
+      "widthMM": 35, "heightMM": 45, "headHeightMM": [25, 35],
+      "backgrounds": ["white"]
+    },
+    {
+      "id": "au-passport", "countryCode": "AU", "countryName": "Australia", "region": "asiaPacific", "document": "passport",
+      "widthMM": 35, "heightMM": 45, "headHeightMM": [32, 36],
+      "backgrounds": ["white", "lightGrey"]
+    },
+    {
+      "id": "nz-passport", "countryCode": "NZ", "countryName": "New Zealand", "region": "asiaPacific", "document": "passport",
+      "widthMM": 35, "heightMM": 45, "headHeightMM": [32, 36],
+      "backgrounds": ["lightGrey", "white"]
+    },
+    {
+      "id": "ae-visa", "countryCode": "AE", "countryName": "United Arab Emirates", "region": "middleEast", "document": "visa",
+      "widthMM": 43, "heightMM": 55, "headHeightMM": [32, 38],
+      "backgrounds": ["white"],
+      "notes": ["Face should take up about 70–80% of the photo."]
+    }
+  ]
+}

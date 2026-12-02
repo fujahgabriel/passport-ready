@@ -1,0 +1,19 @@
+// Branding & signing for your build of Passport Ready.
+//
+// Forks: change these values to rebrand the app — no other project edits needed.
+// For personal values you don't want to commit (like your Apple team ID),
+// create Configs/Local.xcconfig (git-ignored); anything set there wins.
+
+// Name shown under the app icon and in permission prompts.
+APP_DISPLAY_NAME = Passport Ready
+
+// Reverse-DNS prefix you own, e.g. com.yourcompany. The app id becomes $(BUNDLE_ID_PREFIX).app
+BUNDLE_ID_PREFIX = com.passportready
+
+// Your Apple Developer team ID (needed to run on a device). Best set in Local.xcconfig.
+DEVELOPMENT_TEAM =
+
+MARKETING_VERSION = 1.1.0
+CURRENT_PROJECT_VERSION = 2
+
+#include? "Local.xcconfig"
